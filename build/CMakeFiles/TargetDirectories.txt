@@ -1,0 +1,3 @@
+/mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build/CMakeFiles/user_demo.dir
+/mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build/CMakeFiles/rebuild_cache.dir
