@@ -8,8 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/Person.cpp" "CMakeFiles/user_demo.dir/src/Person.cpp.o" "gcc" "CMakeFiles/user_demo.dir/src/Person.cpp.o.d"
-  "/mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/main.cpp" "CMakeFiles/user_demo.dir/src/main.cpp.o" "gcc" "CMakeFiles/user_demo.dir/src/main.cpp.o.d"
+  "/mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/Person.cpp" "CMakeFiles/user_demo.dir/src/Person.cpp.o" "gcc" "CMakeFiles/user_demo.dir/src/Person.cpp.o.d"
+  "/mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/main.cpp" "CMakeFiles/user_demo.dir/src/main.cpp.o" "gcc" "CMakeFiles/user_demo.dir/src/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

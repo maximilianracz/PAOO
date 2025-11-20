@@ -1,0 +1,4 @@
+/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles/tema2.dir
+/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles/run.dir
+/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles/rebuild_cache.dir

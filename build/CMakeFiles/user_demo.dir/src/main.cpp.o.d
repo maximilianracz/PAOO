@@ -1,8 +1,8 @@
 CMakeFiles/user_demo.dir/src/main.cpp.o: \
- /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/main.cpp \
+ /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/main.cpp \
  /usr/include/stdc-predef.h \
- /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/Person.hpp \
- /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/Pet.hpp \
+ /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/Person.hpp \
+ /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/Pet.hpp \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

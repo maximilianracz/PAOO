@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /mnt/c/Users/maxim/OneDrive/Desktop/PAOO
+CMAKE_SOURCE_DIR = /mnt/c/Users/maxim/Desktop/PAOO/PAOO
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build
+CMAKE_BINARY_DIR = /mnt/c/Users/maxim/Desktop/PAOO/PAOO/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/user_demo.dir/depend.make
@@ -70,32 +70,32 @@ include CMakeFiles/user_demo.dir/progress.make
 include CMakeFiles/user_demo.dir/flags.make
 
 CMakeFiles/user_demo.dir/src/Person.cpp.o: CMakeFiles/user_demo.dir/flags.make
-CMakeFiles/user_demo.dir/src/Person.cpp.o: /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/Person.cpp
+CMakeFiles/user_demo.dir/src/Person.cpp.o: /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/Person.cpp
 CMakeFiles/user_demo.dir/src/Person.cpp.o: CMakeFiles/user_demo.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/user_demo.dir/src/Person.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/user_demo.dir/src/Person.cpp.o -MF CMakeFiles/user_demo.dir/src/Person.cpp.o.d -o CMakeFiles/user_demo.dir/src/Person.cpp.o -c /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/Person.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/user_demo.dir/src/Person.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/user_demo.dir/src/Person.cpp.o -MF CMakeFiles/user_demo.dir/src/Person.cpp.o.d -o CMakeFiles/user_demo.dir/src/Person.cpp.o -c /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/Person.cpp
 
 CMakeFiles/user_demo.dir/src/Person.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/user_demo.dir/src/Person.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/Person.cpp > CMakeFiles/user_demo.dir/src/Person.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/Person.cpp > CMakeFiles/user_demo.dir/src/Person.cpp.i
 
 CMakeFiles/user_demo.dir/src/Person.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/user_demo.dir/src/Person.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/Person.cpp -o CMakeFiles/user_demo.dir/src/Person.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/Person.cpp -o CMakeFiles/user_demo.dir/src/Person.cpp.s
 
 CMakeFiles/user_demo.dir/src/main.cpp.o: CMakeFiles/user_demo.dir/flags.make
-CMakeFiles/user_demo.dir/src/main.cpp.o: /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/main.cpp
+CMakeFiles/user_demo.dir/src/main.cpp.o: /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/main.cpp
 CMakeFiles/user_demo.dir/src/main.cpp.o: CMakeFiles/user_demo.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/user_demo.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/user_demo.dir/src/main.cpp.o -MF CMakeFiles/user_demo.dir/src/main.cpp.o.d -o CMakeFiles/user_demo.dir/src/main.cpp.o -c /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/user_demo.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/user_demo.dir/src/main.cpp.o -MF CMakeFiles/user_demo.dir/src/main.cpp.o.d -o CMakeFiles/user_demo.dir/src/main.cpp.o -c /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/main.cpp
 
 CMakeFiles/user_demo.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/user_demo.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/main.cpp > CMakeFiles/user_demo.dir/src/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/main.cpp > CMakeFiles/user_demo.dir/src/main.cpp.i
 
 CMakeFiles/user_demo.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/user_demo.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/src/main.cpp -o CMakeFiles/user_demo.dir/src/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/maxim/Desktop/PAOO/PAOO/src/main.cpp -o CMakeFiles/user_demo.dir/src/main.cpp.s
 
 # Object files for target user_demo
 user_demo_OBJECTS = \
@@ -109,7 +109,7 @@ user_demo: CMakeFiles/user_demo.dir/src/Person.cpp.o
 user_demo: CMakeFiles/user_demo.dir/src/main.cpp.o
 user_demo: CMakeFiles/user_demo.dir/build.make
 user_demo: CMakeFiles/user_demo.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable user_demo"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable user_demo"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/user_demo.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -121,6 +121,6 @@ CMakeFiles/user_demo.dir/clean:
 .PHONY : CMakeFiles/user_demo.dir/clean
 
 CMakeFiles/user_demo.dir/depend:
-	cd /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/maxim/OneDrive/Desktop/PAOO /mnt/c/Users/maxim/OneDrive/Desktop/PAOO /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build /mnt/c/Users/maxim/OneDrive/Desktop/PAOO/build/CMakeFiles/user_demo.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /mnt/c/Users/maxim/Desktop/PAOO/PAOO/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /mnt/c/Users/maxim/Desktop/PAOO/PAOO /mnt/c/Users/maxim/Desktop/PAOO/PAOO /mnt/c/Users/maxim/Desktop/PAOO/PAOO/build /mnt/c/Users/maxim/Desktop/PAOO/PAOO/build /mnt/c/Users/maxim/Desktop/PAOO/PAOO/build/CMakeFiles/user_demo.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/user_demo.dir/depend
 
