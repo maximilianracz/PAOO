@@ -1,0 +1,3 @@
+/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema3/build/CMakeFiles/tema3.dir
+/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema3/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema3/build/CMakeFiles/rebuild_cache.dir

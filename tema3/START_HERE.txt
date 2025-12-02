@@ -1,0 +1,63 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║                 PAOO TEMA 3 - START HERE!                            ║
+║                                                                      ║
+║  Item 13: Use objects to manage resources (RAII)                    ║
+║  Item 14: Think carefully about copying behavior                    ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+📖 READ THIS FIRST: QUICK_START.md
+
+🎯 QUICKEST START:
+
+   Windows (WSL - like tema2):
+   ═══════════════════════════
+   1. Open WSL terminal
+   2. cd /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema3
+   3. chmod +x build_wsl.sh
+   4. ./build_wsl.sh
+   
+   Windows (Native):
+   ═════════════════
+   1. Double-click: build_and_run.bat
+   
+   Linux/Mac/Git Bash:
+   ═══════════════════
+   1. chmod +x build_and_run.sh
+   2. ./build_and_run.sh
+
+📚 FILES TO READ:
+
+   ✓ QUICK_START.md  - Quick setup guide (START HERE!)
+   ✓ README.md       - Detailed documentation
+   ✓ src/            - Source code with examples
+
+🎓 WHAT YOU'LL LEARN:
+
+   ✓ RAII - Resource Acquisition Is Initialization
+   ✓ Smart pointers (unique_ptr, shared_ptr)
+   ✓ Exception-safe resource management
+   ✓ Four copying strategies for RAII classes
+   ✓ Move semantics and ownership transfer
+
+🔥 DEMONSTRATIONS:
+
+   ❌ BAD: Resource leaks with raw pointers
+   ✅ GOOD: Automatic cleanup with RAII
+   
+   1. Prohibit Copying (mutexes, locks)
+   2. Reference Counting (shared resources)
+   3. Deep Copy (independent copies)
+   4. Transfer Ownership (unique resources)
+
+💡 AFTER BUILDING:
+
+   Choose option 3 in the menu to see all examples!
+
+══════════════════════════════════════════════════════════════════════
+
+Questions? Check QUICK_START.md or README.md for detailed help.
+
+Good luck! 🚀
+

@@ -8,9 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/AdvancedResource.cpp" "CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o" "gcc" "CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o.d"
-  "/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/Resource.cpp" "CMakeFiles/tema2.dir/src/Resource.cpp.o" "gcc" "CMakeFiles/tema2.dir/src/Resource.cpp.o.d"
-  "/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main.cpp" "CMakeFiles/tema2.dir/src/main.cpp.o" "gcc" "CMakeFiles/tema2.dir/src/main.cpp.o.d"
+  "/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/DatabaseConnection.cpp" "CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o" "gcc" "CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o.d"
+  "/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/SecureDatabaseConnection.cpp" "CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o" "gcc" "CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o.d"
+  "/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main_database.cpp" "CMakeFiles/tema2.dir/src/main_database.cpp.o" "gcc" "CMakeFiles/tema2.dir/src/main_database.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

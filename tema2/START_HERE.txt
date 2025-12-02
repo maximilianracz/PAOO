@@ -1,0 +1,73 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║     📚 TEMA 2: Effective C++ Items 10, 11, 12                 ║
+║     🎯 Exemplu Palpabil - Conexiuni Baze de Date              ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+👋 BINE AI VENIT!
+
+🚀 PAȘI RAPIZI:
+
+1️⃣  Ai g++ sau CMake instalat?
+    
+    ✅ DA:  Citește QUICK_START.md și rulează:
+            • Windows:    .\build_manual.bat
+            • Linux/Mac:  ./build_manual.sh
+    
+    ❌ NU:  Citește INSTALARE.md pentru instalare
+
+
+2️⃣  După ce programul rulează, citește README_DATABASE.md
+    pentru explicații detaliate despre Items 10, 11, 12
+
+
+📖 GHID FIȘIERE:
+
+┌─────────────────────────┬──────────────────────────────────────┐
+│ Fișier                  │ Când să-l citești                    │
+├─────────────────────────┼──────────────────────────────────────┤
+│ README.md               │ Overview general al proiectului      │
+│ QUICK_START.md          │ Dacă ai g++/CMake deja instalat      │
+│ INSTALARE.md            │ Dacă trebuie să instalezi g++/CMake  │
+│ README_DATABASE.md      │ Explicații Items 10, 11, 12          │
+└─────────────────────────┴──────────────────────────────────────┘
+
+🔧 SCRIPTURI DISPONIBILE:
+
+Cu CMake:
+  • build_and_run.sh / .bat      → Configurare + Build + Run automat
+
+Fără CMake (doar g++):
+  • build_manual.sh / .bat       → Compilare directă + Run
+
+📁 COD SURSĂ:
+
+src/
+  ├── DatabaseConnection.h         → Clasa de bază (Items 10, 11)
+  ├── DatabaseConnection.cpp
+  ├── SecureDatabaseConnection.h   → Clasa derivată (Item 12)
+  ├── SecureDatabaseConnection.cpp
+  └── main_database.cpp            → Program principal cu teste
+
+⚡ COMPILARE RAPIDĂ (dacă ai g++):
+
+Windows:
+  g++ -std=c++11 -Isrc -o tema2.exe src\main_database.cpp src\DatabaseConnection.cpp src\SecureDatabaseConnection.cpp
+  tema2.exe
+
+Linux/Mac/WSL:
+  g++ -std=c++11 -Isrc -o tema2 src/main_database.cpp src/DatabaseConnection.cpp src/SecureDatabaseConnection.cpp
+  ./tema2
+
+💡 PROBLEMA FRECVENTĂ:
+
+Dacă vezi "cmake is not recognized" sau "g++ is not recognized":
+  → Citește INSTALARE.md pentru soluții (WSL, MSYS2, MinGW, etc.)
+
+╔════════════════════════════════════════════════════════════════╗
+║  🎓 Succes la laborator!                                       ║
+╚════════════════════════════════════════════════════════════════╝
+
+
+

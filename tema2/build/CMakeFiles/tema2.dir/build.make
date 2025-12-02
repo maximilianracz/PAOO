@@ -69,60 +69,60 @@ include CMakeFiles/tema2.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/tema2.dir/flags.make
 
-CMakeFiles/tema2.dir/src/main.cpp.o: CMakeFiles/tema2.dir/flags.make
-CMakeFiles/tema2.dir/src/main.cpp.o: /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main.cpp
-CMakeFiles/tema2.dir/src/main.cpp.o: CMakeFiles/tema2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/tema2.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tema2.dir/src/main.cpp.o -MF CMakeFiles/tema2.dir/src/main.cpp.o.d -o CMakeFiles/tema2.dir/src/main.cpp.o -c /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main.cpp
+CMakeFiles/tema2.dir/src/main_database.cpp.o: CMakeFiles/tema2.dir/flags.make
+CMakeFiles/tema2.dir/src/main_database.cpp.o: /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main_database.cpp
+CMakeFiles/tema2.dir/src/main_database.cpp.o: CMakeFiles/tema2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/tema2.dir/src/main_database.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tema2.dir/src/main_database.cpp.o -MF CMakeFiles/tema2.dir/src/main_database.cpp.o.d -o CMakeFiles/tema2.dir/src/main_database.cpp.o -c /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main_database.cpp
 
-CMakeFiles/tema2.dir/src/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tema2.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main.cpp > CMakeFiles/tema2.dir/src/main.cpp.i
+CMakeFiles/tema2.dir/src/main_database.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tema2.dir/src/main_database.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main_database.cpp > CMakeFiles/tema2.dir/src/main_database.cpp.i
 
-CMakeFiles/tema2.dir/src/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tema2.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main.cpp -o CMakeFiles/tema2.dir/src/main.cpp.s
+CMakeFiles/tema2.dir/src/main_database.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tema2.dir/src/main_database.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main_database.cpp -o CMakeFiles/tema2.dir/src/main_database.cpp.s
 
-CMakeFiles/tema2.dir/src/Resource.cpp.o: CMakeFiles/tema2.dir/flags.make
-CMakeFiles/tema2.dir/src/Resource.cpp.o: /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/Resource.cpp
-CMakeFiles/tema2.dir/src/Resource.cpp.o: CMakeFiles/tema2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/tema2.dir/src/Resource.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tema2.dir/src/Resource.cpp.o -MF CMakeFiles/tema2.dir/src/Resource.cpp.o.d -o CMakeFiles/tema2.dir/src/Resource.cpp.o -c /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/Resource.cpp
+CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o: CMakeFiles/tema2.dir/flags.make
+CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o: /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/DatabaseConnection.cpp
+CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o: CMakeFiles/tema2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o -MF CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o.d -o CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o -c /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/DatabaseConnection.cpp
 
-CMakeFiles/tema2.dir/src/Resource.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tema2.dir/src/Resource.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/Resource.cpp > CMakeFiles/tema2.dir/src/Resource.cpp.i
+CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/DatabaseConnection.cpp > CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.i
 
-CMakeFiles/tema2.dir/src/Resource.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tema2.dir/src/Resource.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/Resource.cpp -o CMakeFiles/tema2.dir/src/Resource.cpp.s
+CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/DatabaseConnection.cpp -o CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.s
 
-CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o: CMakeFiles/tema2.dir/flags.make
-CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o: /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/AdvancedResource.cpp
-CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o: CMakeFiles/tema2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o -MF CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o.d -o CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o -c /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/AdvancedResource.cpp
+CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o: CMakeFiles/tema2.dir/flags.make
+CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o: /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/SecureDatabaseConnection.cpp
+CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o: CMakeFiles/tema2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o -MF CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o.d -o CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o -c /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/SecureDatabaseConnection.cpp
 
-CMakeFiles/tema2.dir/src/AdvancedResource.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tema2.dir/src/AdvancedResource.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/AdvancedResource.cpp > CMakeFiles/tema2.dir/src/AdvancedResource.cpp.i
+CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/SecureDatabaseConnection.cpp > CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.i
 
-CMakeFiles/tema2.dir/src/AdvancedResource.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tema2.dir/src/AdvancedResource.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/AdvancedResource.cpp -o CMakeFiles/tema2.dir/src/AdvancedResource.cpp.s
+CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/SecureDatabaseConnection.cpp -o CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.s
 
 # Object files for target tema2
 tema2_OBJECTS = \
-"CMakeFiles/tema2.dir/src/main.cpp.o" \
-"CMakeFiles/tema2.dir/src/Resource.cpp.o" \
-"CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o"
+"CMakeFiles/tema2.dir/src/main_database.cpp.o" \
+"CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o" \
+"CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o"
 
 # External object files for target tema2
 tema2_EXTERNAL_OBJECTS =
 
-bin/tema2: CMakeFiles/tema2.dir/src/main.cpp.o
-bin/tema2: CMakeFiles/tema2.dir/src/Resource.cpp.o
-bin/tema2: CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o
+bin/tema2: CMakeFiles/tema2.dir/src/main_database.cpp.o
+bin/tema2: CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o
+bin/tema2: CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o
 bin/tema2: CMakeFiles/tema2.dir/build.make
 bin/tema2: CMakeFiles/tema2.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable bin/tema2"

@@ -142,77 +142,77 @@ run/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/run.dir/build.make CMakeFiles/run.dir/build
 .PHONY : run/fast
 
-src/AdvancedResource.o: src/AdvancedResource.cpp.o
-.PHONY : src/AdvancedResource.o
+src/DatabaseConnection.o: src/DatabaseConnection.cpp.o
+.PHONY : src/DatabaseConnection.o
 
 # target to build an object file
-src/AdvancedResource.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o
-.PHONY : src/AdvancedResource.cpp.o
+src/DatabaseConnection.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o
+.PHONY : src/DatabaseConnection.cpp.o
 
-src/AdvancedResource.i: src/AdvancedResource.cpp.i
-.PHONY : src/AdvancedResource.i
+src/DatabaseConnection.i: src/DatabaseConnection.cpp.i
+.PHONY : src/DatabaseConnection.i
 
 # target to preprocess a source file
-src/AdvancedResource.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/AdvancedResource.cpp.i
-.PHONY : src/AdvancedResource.cpp.i
+src/DatabaseConnection.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.i
+.PHONY : src/DatabaseConnection.cpp.i
 
-src/AdvancedResource.s: src/AdvancedResource.cpp.s
-.PHONY : src/AdvancedResource.s
+src/DatabaseConnection.s: src/DatabaseConnection.cpp.s
+.PHONY : src/DatabaseConnection.s
 
 # target to generate assembly for a file
-src/AdvancedResource.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/AdvancedResource.cpp.s
-.PHONY : src/AdvancedResource.cpp.s
+src/DatabaseConnection.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.s
+.PHONY : src/DatabaseConnection.cpp.s
 
-src/Resource.o: src/Resource.cpp.o
-.PHONY : src/Resource.o
+src/SecureDatabaseConnection.o: src/SecureDatabaseConnection.cpp.o
+.PHONY : src/SecureDatabaseConnection.o
 
 # target to build an object file
-src/Resource.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/Resource.cpp.o
-.PHONY : src/Resource.cpp.o
+src/SecureDatabaseConnection.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o
+.PHONY : src/SecureDatabaseConnection.cpp.o
 
-src/Resource.i: src/Resource.cpp.i
-.PHONY : src/Resource.i
+src/SecureDatabaseConnection.i: src/SecureDatabaseConnection.cpp.i
+.PHONY : src/SecureDatabaseConnection.i
 
 # target to preprocess a source file
-src/Resource.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/Resource.cpp.i
-.PHONY : src/Resource.cpp.i
+src/SecureDatabaseConnection.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.i
+.PHONY : src/SecureDatabaseConnection.cpp.i
 
-src/Resource.s: src/Resource.cpp.s
-.PHONY : src/Resource.s
+src/SecureDatabaseConnection.s: src/SecureDatabaseConnection.cpp.s
+.PHONY : src/SecureDatabaseConnection.s
 
 # target to generate assembly for a file
-src/Resource.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/Resource.cpp.s
-.PHONY : src/Resource.cpp.s
+src/SecureDatabaseConnection.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.s
+.PHONY : src/SecureDatabaseConnection.cpp.s
 
-src/main.o: src/main.cpp.o
-.PHONY : src/main.o
+src/main_database.o: src/main_database.cpp.o
+.PHONY : src/main_database.o
 
 # target to build an object file
-src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/main.cpp.o
-.PHONY : src/main.cpp.o
+src/main_database.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/main_database.cpp.o
+.PHONY : src/main_database.cpp.o
 
-src/main.i: src/main.cpp.i
-.PHONY : src/main.i
+src/main_database.i: src/main_database.cpp.i
+.PHONY : src/main_database.i
 
 # target to preprocess a source file
-src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/main.cpp.i
-.PHONY : src/main.cpp.i
+src/main_database.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/main_database.cpp.i
+.PHONY : src/main_database.cpp.i
 
-src/main.s: src/main.cpp.s
-.PHONY : src/main.s
+src/main_database.s: src/main_database.cpp.s
+.PHONY : src/main_database.s
 
 # target to generate assembly for a file
-src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/main.cpp.s
-.PHONY : src/main.cpp.s
+src/main_database.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/tema2.dir/build.make CMakeFiles/tema2.dir/src/main_database.cpp.s
+.PHONY : src/main_database.cpp.s
 
 # Help Target
 help:
@@ -224,15 +224,15 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... run"
 	@echo "... tema2"
-	@echo "... src/AdvancedResource.o"
-	@echo "... src/AdvancedResource.i"
-	@echo "... src/AdvancedResource.s"
-	@echo "... src/Resource.o"
-	@echo "... src/Resource.i"
-	@echo "... src/Resource.s"
-	@echo "... src/main.o"
-	@echo "... src/main.i"
-	@echo "... src/main.s"
+	@echo "... src/DatabaseConnection.o"
+	@echo "... src/DatabaseConnection.i"
+	@echo "... src/DatabaseConnection.s"
+	@echo "... src/SecureDatabaseConnection.o"
+	@echo "... src/SecureDatabaseConnection.i"
+	@echo "... src/SecureDatabaseConnection.s"
+	@echo "... src/main_database.o"
+	@echo "... src/main_database.i"
+	@echo "... src/main_database.s"
 .PHONY : help
 
 

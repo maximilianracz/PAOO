@@ -1,7 +1,8 @@
-CMakeFiles/tema2.dir/src/main.cpp.o: \
- /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/main.cpp \
+CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o: \
+ /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/SecureDatabaseConnection.cpp \
  /usr/include/stdc-predef.h \
- /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/Resource.h \
+ /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/SecureDatabaseConnection.h \
+ /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/DatabaseConnection.h \
  /usr/include/c++/13/iostream /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -146,5 +147,4 @@ CMakeFiles/tema2.dir/src/main.cpp.o: \
  /usr/include/c++/13/bits/basic_ios.tcc \
  /usr/include/c++/13/bits/ostream.tcc /usr/include/c++/13/istream \
  /usr/include/c++/13/bits/istream.tcc /usr/include/c++/13/cstring \
- /usr/include/string.h /usr/include/strings.h /usr/include/c++/13/ctime \
- /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/src/AdvancedResource.h
+ /usr/include/string.h /usr/include/strings.h /usr/include/c++/13/ctime

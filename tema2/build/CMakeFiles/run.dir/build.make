@@ -67,7 +67,7 @@ include CMakeFiles/run.dir/compiler_depend.make
 include CMakeFiles/run.dir/progress.make
 
 CMakeFiles/run: bin/tema2
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running Tema 2 - Items 10, 11, 12..."
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running Tema 2 - Database Connection Example..."
 	cd /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/bin && /mnt/c/Users/maxim/Desktop/PAOO/PAOO/tema2/build/bin/tema2
 
 run: CMakeFiles/run

@@ -1,1 +1,1 @@
-/usr/bin/c++ CMakeFiles/tema2.dir/src/main.cpp.o CMakeFiles/tema2.dir/src/Resource.cpp.o CMakeFiles/tema2.dir/src/AdvancedResource.cpp.o -o bin/tema2 
+/usr/bin/c++ CMakeFiles/tema2.dir/src/main_database.cpp.o CMakeFiles/tema2.dir/src/DatabaseConnection.cpp.o CMakeFiles/tema2.dir/src/SecureDatabaseConnection.cpp.o -o bin/tema2 
